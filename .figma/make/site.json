@@ -1,0 +1,12 @@
+{
+  "title": "Vijayadurga Cold Press Oil",
+  "description": "Shop traditional wooden cold-pressed oils from Vijayadurga. Explore eight oils, select pack sizes and order directly on WhatsApp.",
+  "language": "te",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": true,
+    "ignoreReducedMotion": false
+  }
+}
